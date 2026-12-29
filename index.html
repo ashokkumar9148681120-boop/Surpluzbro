@@ -29,7 +29,7 @@
 <div class="trust"><span>Business-focused network</span><span>Buyer-seller matching</span><span>Karnataka-first</span></div>
 <p class="lang">ಕರ್ನಾಟಕದ ವ್ಯಾಪಾರಿಗಳು ಮತ್ತು ಕೈಗಾರಿಕೆಗಳಿಗಾಗಿ ಹೆಚ್ಚುವರಿ ಸ್ಟಾಕ್ ಖರೀದಿ–ಮಾರಾಟ ವೇದಿಕೆ.</p>
 </div>
-<div class="visual"><div class="visualHead"><b>Inventory recovery workspace</b><span class="live">● DEMO PREVIEW</span></div>
+<div class="visual"><div class="visualHead"><b>Inventory recovery workspace</b><span class="live">● WHATSAPP ENQUIRIES</span></div>
 <div class="statGrid"><div class="stat"><strong>01</strong><small>Upload surplus stock</small></div><div class="stat"><strong>02</strong><small>Find relevant buyers</small></div><div class="stat"><strong>03</strong><small>Compare offers</small></div><div class="stat"><strong>04</strong><small>Complete the deal</small></div></div>
 <div class="matchCard"><div class="matchTop"><span>Sample buyer match</span><span style="color:#13845b">Illustrative</span></div><b>Corrugated packaging stock</b><div class="matchLine"><i></i></div><small>Category, quantity and location match — human verification required.</small></div>
 <div class="float">✦ AI-assisted matching</div>
@@ -63,7 +63,7 @@
 <div class="listingGrid" id="listingGrid"></div>
 </div></div></section>
 </main>
-<footer class="footer"><div class="wrap"><div class="footgrid"><div><a class="brand" href="#" style="color:#fff"><span class="logo">S</span><span>StockBridge AI<small style="color:#9fb0c2">SURPLUS INVENTORY EXCHANGE</small></span></a><p>Connecting surplus inventory with business buyers. Karnataka-first B2B marketplace concept.</p></div><div><h4>Explore</h4><a href="#how">How it works</a><a href="#categories">Categories</a><a href="#listings">Inventory preview</a></div><div><h4>Get started</h4><a href="#" onclick="openModal('sell');return false">Sell surplus stock</a><a href="#" onclick="openModal('requirement');return false">Post buyer requirement</a><a href="mailto:hello@yourdomain.com">Contact: hello@yourdomain.com</a></div></div><div class="footbottom"><span>© <span id="year"></span> StockBridge AI. Brand name is a working title.</span><span>Demo website • No live transactions or verified listings yet</span></div></div></footer>
+<footer class="footer"><div class="wrap"><div class="footgrid"><div><a class="brand" href="#" style="color:#fff"><span class="logo">S</span><span>StockBridge AI<small style="color:#9fb0c2">SURPLUS INVENTORY EXCHANGE</small></span></a><p>Connecting surplus inventory with business buyers. Karnataka-first B2B marketplace concept.</p></div><div><h4>Explore</h4><a href="#how">How it works</a><a href="#categories">Categories</a><a href="#listings">Inventory preview</a></div><div><h4>Get started</h4><a href="#" onclick="openModal('sell');return false">Sell surplus stock</a><a href="#" onclick="openModal('requirement');return false">Post buyer requirement</a><a href="mailto:hello@yourdomain.com">Contact: hello@yourdomain.com</a></div></div><div class="footbottom"><span>© <span id="year"></span> StockBridge AI. Brand name is a working title.</span><span>WhatsApp enquiry channel • Listings are subject to verification</span></div></div></footer>
 <div class="modal" id="sellModal"><div class="modalBox"><div class="modalHead"><h2>List surplus inventory</h2><button class="close" onclick="closeModal('sell')">×</button></div><p class="hint">Submit the stock details for review. Do not upload confidential documents or personal sensitive data in this demo.</p>
 <form id="sellForm"><div class="formgrid">
 <div class="field"><label>Business / company name *</label><input name="business" required placeholder="Your business name"></div>
@@ -78,7 +78,7 @@
 <div class="field"><label>Location *</label><input name="location" required placeholder="e.g. Peenya, Bengaluru"></div>
 <div class="field full"><label>Stock details / specifications</label><textarea name="details" placeholder="Age of stock, brand, model, batch, invoice availability, inspection details..."></textarea></div>
 <div class="field full"><label>Product photo (optional)</label><input name="photo" type="file" accept="image/*"><span class="hint">Demo version: photo is not uploaded to a server.</span></div>
-</div><div class="notice">Submitting this demo form stores the listing only in this browser. It does not notify a real sales team or publish the listing online.</div><button class="btn primary" type="submit" style="width:100%">Submit stock for review</button></form></div></div>
+</div><div class="notice">Submit to open WhatsApp with your stock details. Review the message and tap Send in WhatsApp.</div><button class="btn primary" type="submit" style="width:100%">Submit stock for review</button></form></div></div>
 <div class="modal" id="requirementModal"><div class="modalBox"><div class="modalHead"><h2>Post a buyer requirement</h2><button class="close" onclick="closeModal('requirement')">×</button></div><p class="hint">Tell us what bulk stock your business wants to purchase.</p>
 <form id="requirementForm"><div class="formgrid">
 <div class="field"><label>Business name *</label><input name="business" required></div><div class="field"><label>Contact person *</label><input name="contact" required></div>
@@ -87,7 +87,7 @@
 <div class="field"><label>Required quantity *</label><input name="quantity" required></div><div class="field"><label>Maximum budget (₹)</label><input name="budget" type="number" min="0"></div>
 <div class="field"><label>Delivery location *</label><input name="location" required></div><div class="field"><label>Acceptable condition</label><select name="condition"><option>New / unused only</option><option>Open box acceptable</option><option>Used acceptable</option><option>Discuss with seller</option></select></div>
 <div class="field full"><label>Additional specifications</label><textarea name="details"></textarea></div>
-</div><div class="notice">Demo form only: the requirement is saved in this browser and is not sent to real sellers.</div><button class="btn primary" type="submit" style="width:100%">Submit buyer requirement</button></form></div></div>
+</div><div class="notice">Submit to open WhatsApp with your buying requirement. Review the message and tap Send in WhatsApp.</div><button class="btn primary" type="submit" style="width:100%">Submit buyer requirement</button></form></div></div>
 <div class="toast" id="toast"></div>
 <script>
 const sample=[
@@ -113,8 +113,9 @@ function openModal(type){document.getElementById(type==="sell"?"sellModal":"requ
 function closeModal(type){document.getElementById(type==="sell"?"sellModal":"requirementModal").classList.remove("show")}
 function showToast(msg){const t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),3200)}
 function formData(form){return Object.fromEntries(new FormData(form).entries())}
-document.getElementById("sellForm").addEventListener("submit",e=>{e.preventDefault();const d=formData(e.target);d.createdAt=new Date().toISOString();d.price=d.price?`₹${Number(d.price).toLocaleString("en-IN")}`:"Price on request";const all=getStock();all.unshift(d);saveStock(all);e.target.reset();closeModal("sell");renderListings();showToast("Stock listing saved in this browser demo.");});
-document.getElementById("requirementForm").addEventListener("submit",e=>{e.preventDefault();const all=JSON.parse(localStorage.getItem(keyReq)||"[]");all.unshift({...formData(e.target),createdAt:new Date().toISOString()});localStorage.setItem(keyReq,JSON.stringify(all));e.target.reset();closeModal("requirement");showToast("Buyer requirement saved in this browser demo.");});
+function sendWhatsApp(message){window.location.href="https://wa.me/919148681120?text="+encodeURIComponent(message)}
+document.getElementById("sellForm").addEventListener("submit",e=>{e.preventDefault();const d=formData(e.target);const message=["STOCKBRIDGE AI - NEW SURPLUS STOCK","Business: "+d.business,"Contact: "+d.contact,"Mobile: "+d.phone,"Email: "+(d.email||"Not provided"),"Product: "+d.product,"Category: "+d.category,"Quantity: "+d.quantity,"Expected price: "+(d.price?"Rs. "+d.price:"Price on request"),"Condition: "+d.condition,"Location: "+d.location,"Details: "+(d.details||"None")].join("\n");sendWhatsApp(message)});
+document.getElementById("requirementForm").addEventListener("submit",e=>{e.preventDefault();const d=formData(e.target);const message=["STOCKBRIDGE AI - NEW BUYER REQUIREMENT","Business: "+d.business,"Contact: "+d.contact,"Mobile: "+d.phone,"Email: "+(d.email||"Not provided"),"Product required: "+d.product,"Category: "+d.category,"Quantity: "+d.quantity,"Maximum budget: "+(d.budget?"Rs. "+d.budget:"Not specified"),"Delivery location: "+d.location,"Condition: "+(d.condition||"Not specified"),"Details: "+(d.details||"None")].join("\n");sendWhatsApp(message)});
 document.querySelectorAll(".modal").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)m.classList.remove("show")}));
 document.getElementById("year").textContent=new Date().getFullYear();renderListings();
 </script>
